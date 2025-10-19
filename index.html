@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ready For Hire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0"
+  }
+}
+</script>
+<style>
+  :root {
+    --background-start-rgb: 10, 25, 47;
+    --background-end-rgb: 21, 94, 117;
+    --card-bg-rgb: 255, 255, 255;
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --accent-primary: #22d3ee;
+    --accent-secondary: #0ea5e9;
+    --accent-glow: 0 0 15px 0px rgba(34, 211, 238, 0.4);
+    --border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  body {
+    background-color: rgb(var(--background-start-rgb));
+    background-image: radial-gradient(at 20% 20%, hsla(212, 96%, 25%, 0.3) 0px, transparent 50%),
+                      radial-gradient(at 80% 20%, hsla(190, 96%, 30%, 0.3) 0px, transparent 50%),
+                      radial-gradient(at 80% 80%, hsla(240, 96%, 25%, 0.3) 0px, transparent 50%);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+  
+  .glass-card {
+    background-color: rgba(var(--card-bg-rgb), 0.05);
+    border: 1px solid var(--border-color);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+  }
+  
+  .aurora-container {
+    position: relative;
+    /* overflow: hidden; -- This was preventing scrolling! */
+  }
+
+  .accent-gradient-text {
+    background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+  }
+  
+  .btn-primary {
+    background: linear-gradient(90deg, var(--accent-secondary), var(--accent-primary));
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--accent-glow);
+  }
+  
+  .btn-primary:disabled {
+    background: #4b5563;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+  }
+
+  /* Custom Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+</style>
+</head>
+  <body class="aurora-container">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

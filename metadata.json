@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Ready For Hire",
+  "description": "An application to help engineering students assess their placement readiness. It provides guided paths with quizzes, assessments, and personalized roadmaps to help students prepare for their careers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
